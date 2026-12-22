@@ -3,6 +3,9 @@
 
 Survive a campaign, see how long you can hold out in Endless, or host a match with friends on your Wi-Fi. Vanguard is a 3D shooter with ten maps, solo play, offline bots and local multiplayer.
 
+NOTE: You can get the .deb versionn of the game in releases alongside older versions
+
+
 **[View the multiplayer release](https://github.com/TheGamerX265/Vanguard/releases/tag/indie-game)** · [All releases](https://github.com/TheGamerX265/Vanguard/releases) · [Report a bug](https://github.com/TheGamerX265/Vanguard/issues)
 
 ## Download the game
